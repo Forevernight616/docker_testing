@@ -1,0 +1,2 @@
+Ex 1.10:
+docker run -p 8080:8080 web-server
