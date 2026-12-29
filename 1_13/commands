@@ -1,0 +1,3 @@
+vim Dockerfile
+docker build -t exc_13 .
+docker run -p 8080:8080 exc_13
