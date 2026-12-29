@@ -1,0 +1,2 @@
+vim Dockerfile
+docker build . -t exc_1_11 && docker run -p 8080:8080 exc_1_11
